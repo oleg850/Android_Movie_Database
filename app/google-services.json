@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1079603491576",
+    "project_id": "turban-ffef5",
+    "storage_bucket": "turban-ffef5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1079603491576:android:fcd3ff04390a0c6697c10d",
+        "android_client_info": {
+          "package_name": "tech.clevercraft.assignment3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxrA-YCltQynUFoLRB_QUR9jOnp31gMnU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

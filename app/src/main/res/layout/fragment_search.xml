@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".views.Search"
+    android:background="#141414">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/movies_list"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="30dp"
+        android:layout_height="match_parent"
+        android:layout_marginTop="270dp"
+        android:layout_marginBottom="100dp"
+        android:contentDescription="@string/list_of_movies"
+    />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/jockey_one"
+        android:text="@string/app_name"
+        android:textColor="@color/white"
+        android:layout_gravity="center_horizontal"
+        android:textSize="60sp"/>
+
+    <LinearLayout
+        android:id="@+id/horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:layout_marginHorizontal="50dp"
+        android:background="@drawable/rounded_corner"
+        android:layout_marginTop="100dp"
+        android:orientation="horizontal"
+        android:paddingHorizontal="30dp"
+        android:paddingVertical="7dp">
+
+        <EditText
+            android:id="@+id/search_field"
+            android:layout_width="180dp"
+            android:layout_height="50dp"
+            android:autofillHints=""
+            android:gravity="center"
+            android:background="@android:color/transparent"
+            android:hint="@string/search_help"
+            android:textColor="#0e0e0e"
+            android:textColorHint="#3e3e3e"
+            android:inputType="text"
+            android:textSize="20sp"
+            android:text="" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/search_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#00000000"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:insetBottom="0dp"
+            android:padding="15dp"
+            android:scaleX="1.6"
+            android:scaleY="1.6"
+            android:text=""
+            app:iconGravity="textStart"
+            app:icon="@drawable/search"
+            app:iconTint="@color/black"
+            />
+</LinearLayout>
+</FrameLayout>

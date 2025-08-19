@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="#1E1E1E"
+    tools:context=".views.DetailsActivity"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Header Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#000000"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="50dp"
+        android:paddingBottom="10dp"
+        android:orientation="horizontal"
+        android:elevation="8dp">
+
+
+
+        <TextView
+            android:id="@+id/app_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/movie_details"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center_vertical" />
+    </LinearLayout>
+
+    <!-- Content Section -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:background="#000000">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#0e0e0e"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"
+            android:clipToOutline="true">
+
+
+            <!-- Movie Poster -->
+            <ImageView
+                android:id="@+id/movie_image"
+                android:layout_width="match_parent"
+                android:layout_height="400dp"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/movie_banner"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Title and Year -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/rounded_corner_dark"
+                android:padding="20dp"
+                android:layout_marginBottom="16dp"
+
+                >
+
+                <TextView
+                    android:id="@+id/title"
+                    android:layout_width="0dp"
+                    android:layout_weight="5"
+                    android:layout_height="wrap_content"
+                    android:text="@string/the_good_the_bad_and_the_ugly"
+                    android:textSize="26sp"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/year"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_1966"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:textSize="16sp"
+                    android:textColor="#A0A0A0"
+                    android:layout_marginBottom="8dp" />
+                <TextView
+                    android:id="@+id/runtime"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:layout_height="wrap_content"
+                    android:text="@string/_178_min"
+                    android:textSize="18sp"
+                    android:textColor="#A0A0A0"
+                    android:fontFamily="sans-serif-light" />
+            </LinearLayout>
+
+            <!-- Genre -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/rounded_corner_dark"
+            android:padding="20dp"
+            android:layout_marginBottom="16dp"
+
+            >
+            <TextView
+                android:id="@+id/rating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/rated_r"
+                android:textSize="20sp"
+                android:textColor="#A0A0A0"
+                android:fontFamily="sans-serif-light"
+                android:layout_margin="10dp"/>
+
+            <TextView
+                android:id="@+id/genre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/adventure_western"
+                android:textSize="20sp"
+                android:layout_margin="10dp"
+                android:textColor="#A0A0A0"
+                android:layout_marginBottom="8dp" />
+
+
+
+            <!-- Runtime and Rating -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="16dp"
+
+                >
+
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+        <!-- Plot Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_corner_dark"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/plot"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/a_bounty_hunting_scam_joins_two_men_in_an_uneasy_alliance_against_a_third_in_a_race_to_find_a_fortune_in_gold_buried_in_a_remote_cemetery"
+                android:textSize="18sp"
+                android:textColor="#E0E0E0"
+                />
+        </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <Button
+                    android:id="@+id/back_button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Back"
+                    android:layout_gravity="start"
+                    android:layout_weight="0"/>
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1" />
+                <Button
+                    android:id="@+id/add_to_fav"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Add to Fav"
+                    android:layout_weight="0"
+                    android:layout_gravity="end"
+                    android:contentDescription="@string/back"
+                    android:layout_marginEnd="10dp" />
+            </LinearLayout>
+            </LinearLayout>
+
+
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+        <variable
+            name="viewModel"
+            type="tech.clevercraft.assignment3.viewmodels.FavouritesViewModel" />
+    </data>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#141414"
+        tools:context=".views.Favourites">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/favourites_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginHorizontal="30dp"
+            android:layout_marginTop="100dp"
+            android:layout_marginBottom="100dp"
+            android:contentDescription="List of favourite movies" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/jockey_one"
+            android:text="Favourites"
+            android:textColor="@color/white"
+            android:layout_gravity="center_horizontal"
+            android:textSize="60sp"/>
+    </FrameLayout>
+</layout>

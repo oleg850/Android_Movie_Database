@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">MOVIEFLIX 2</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="search_help">Enter a movie</string>
+    <string name="list_of_movies">List of movies</string>
+    <string name="movie_banner">Movie Banner</string>
+    <string name="banner">Banner</string>
+    <string name="movie_details">Movie Details</string>
+    <string name="the_good_the_bad_and_the_ugly">The Good, the Bad and the Ugly</string>
+    <string name="_1966">1966</string>
+    <string name="adventure_western">Adventure, Western</string>
+    <string name="_178_min">178 min</string>
+    <string name="rated_r">Rated: R</string>
+    <string name="a_bounty_hunting_scam_joins_two_men_in_an_uneasy_alliance_against_a_third_in_a_race_to_find_a_fortune_in_gold_buried_in_a_remote_cemetery">A bounty-hunting scam joins two men in an uneasy alliance against a third in a race to find a fortune in gold buried in a remote cemetery.</string>
+    <string name="back">back</string>
+    <string name="favourites">Favourites</string>
+    <string name="search_help2">Search</string>
+</resources>
